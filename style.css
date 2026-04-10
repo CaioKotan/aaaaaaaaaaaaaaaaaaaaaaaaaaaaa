@@ -470,6 +470,19 @@ footer {
     .hamburger {
         display: flex;
     }
+    .service-card h3{
+        font-size: 25px;
+    }
+    .service-card p{
+        font-size: 20px;
+    }
+    .service-card{
+        width: 90%;
+    }
+    .hero-content{
+        padding: 50px;
+    }
+
 
     .nav-links {
         display: none;
